@@ -19,9 +19,54 @@ export const FESTIVAL = {
     "Raffle Prizes",
     "Drinks & More",
   ],
+  lineup: [
+    {
+      day: "Friday",
+      date: "June 26",
+      performers: [
+        {
+          name: "Natasha Nakhle",
+          src: "/assets/images/festival-2026/friday-natasha-nakhle.jpg",
+        },
+        {
+          name: "Nasser Deeb",
+          src: "/assets/images/festival-2026/friday-nasser-deeb.jpg",
+        },
+      ],
+    },
+    {
+      day: "Saturday",
+      date: "June 27",
+      performers: [
+        {
+          name: "Fared Albabli",
+          src: "/assets/images/festival-2026/saturday-fared-albabli.jpg",
+        },
+        {
+          name: "Wissam El Hajj",
+          src: "/assets/images/festival-2026/saturday-wissam-el-hajj.jpg",
+        },
+      ],
+    },
+    {
+      day: "Sunday",
+      date: "June 28",
+      performers: [
+        {
+          name: "George Jabbour",
+          src: "/assets/images/festival-2026/sunday-george-jabbour.jpg",
+        },
+        {
+          name: "Jacqueline Francis",
+          src: "/assets/images/festival-2026/sunday-jacqueline-francis.jpg",
+        },
+      ],
+    },
+  ],
   posterSrc: "/assets/images/festival-2026.png",
   posterWidth: 800,
   posterHeight: 1600,
+  menuSrc: "/assets/images/festival-2026/menu.jpg",
   endIso: "2026-06-29T00:00:00-04:00",
 } as const;
 
