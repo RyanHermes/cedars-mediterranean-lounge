@@ -3,6 +3,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
+import FestivalLineup from "@/components/FestivalLineup";
+import FestivalMenu from "@/components/FestivalMenu";
 import PageHero from "@/components/PageHero";
 
 import { FESTIVAL, isFestivalActive } from "./festival-config";
@@ -85,6 +87,20 @@ export default function FestivalPage() {
                 </li>
               ))}
             </ul>
+          </section>
+
+          <section>
+            <h2 className="font-display text-3xl sm:text-4xl text-gold tracking-tight text-center mb-8">
+              Live Entertainment
+            </h2>
+            <FestivalLineup />
+          </section>
+
+          <section>
+            <h2 className="font-display text-3xl sm:text-4xl text-gold tracking-tight text-center mb-8">
+              Festival Menu
+            </h2>
+            <FestivalMenu />
           </section>
 
           <section>
